@@ -8,7 +8,32 @@ final class SessionModel: ObservableObject {
 
 struct ContentView: View {
     @State private var tab = 0
+    #if DEBUG
+    private var showShareCard: Bool { ProcessInfo.processInfo.arguments.contains("-sharecard") }
+    #endif
     var body: some View {
+        #if DEBUG
+        if showShareCard {
+            ZStack {
+                Theme.paper.ignoresSafeArea()
+                if let img = ShareCardView.renderImage(puzzle: ShareCardView.sharePuzzle(),
+                                                       totalSeconds: 63.0,
+                                                       results: (0..<5).map { QuestionResult(seconds: 8.0 + Double($0) * 2.3, misses: 0, hintUsed: $0 == 2) }) {
+                    Image(uiImage: img)
+                        .resizable()
+                        .scaledToFit()
+                        .padding(24)
+                }
+            }
+        } else {
+            tabBody
+        }
+        #else
+        tabBody
+        #endif
+    }
+
+    private var tabBody: some View {
         TabView(selection: $tab) {
             HomeView()
                 .tabItem { Label("ホーム", systemImage: "house") }

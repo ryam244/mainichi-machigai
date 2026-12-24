@@ -16,7 +16,11 @@ struct MachigaiApp: App {
                 .environmentObject(settings)
                 .preferredColorScheme(.light) // light fixed (washi palette, v3 spec)
                 .onAppear {
+                    #if DEBUG
+                    if !ProcessInfo.processInfo.arguments.contains("-nocon") { AdService.shared.configure() }
+                    #else
                     AdService.shared.configure()
+                    #endif
                     NotificationManager.schedule(settings: settings, store: store)
                 }
                 .onReceive(NotificationCenter.default.publisher(for: .machigaiRescheduleNotifications)) { _ in
