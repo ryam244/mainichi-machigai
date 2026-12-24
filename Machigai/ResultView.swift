@@ -1,5 +1,6 @@
 import SwiftUI
 import UIKit
+import StoreKit
 
 struct ResultView: View {
     let puzzles: [Puzzle]
@@ -7,6 +8,9 @@ struct ResultView: View {
     var onHome: () -> Void
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @EnvironmentObject var settings: SettingsStore
+    @EnvironmentObject var store: Store
+    @Environment(\.requestReview) private var requestReview
+    @State private var viewActive = true
     @State private var displayedSeconds: Double = 0
     @State private var stampsShown = 0
     @State private var cardsShown = false
@@ -85,9 +89,10 @@ struct ResultView: View {
             }
         }
         .onAppear {
-            AdService.shared.onResultShown()
+            viewActive = true
             runSequence()
         }
+        .onDisappear { viewActive = false }
     }
 
     private func answerCard(_ i: Int) -> some View {
@@ -145,7 +150,34 @@ struct ResultView: View {
             }
             try? await Task.sleep(nanoseconds: 150_000_000)
             withAnimation(Motion.fade(reduceMotion)) { cardsShown = true }
+            // Ad check runs only after the result sequence has played out (~1.2s),
+            // so an interstitial never covers the count-up / stamp moment.
+            try? await Task.sleep(nanoseconds: 700_000_000)
+            guard viewActive else { return }
+            let adShown = AdService.shared.onResultShown()
+            // Review prompt: plan conditions, and never right after an ad.
+            if !adShown { ReviewPrompter.maybeRequest(store: store, request: requestReview) }
         }
+    }
+}
+
+/// App Review prompt per PLAN-V3: cumulative >= 3 daily clears, >= 2 played days,
+/// after a daily result screen, never right after an ad. Own 120-day spacing on top
+/// of the system throttle. Counters live in UserDefaults (no save-format migration).
+enum ReviewPrompter {
+    static func noteDailyClear() {
+        let d = UserDefaults.standard
+        d.set(d.integer(forKey: "dailyClearsTotal") + 1, forKey: "dailyClearsTotal")
+    }
+
+    static func maybeRequest(store: Store, request: RequestReviewAction) {
+        let d = UserDefaults.standard
+        guard d.integer(forKey: "dailyClearsTotal") >= 3 else { return }
+        guard store.data.totalPlayDays >= 2 else { return }
+        let last = d.double(forKey: "lastReviewPromptTs")
+        if last > 0, Date().timeIntervalSince1970 - last < 120 * 24 * 3600 { return }
+        d.set(Date().timeIntervalSince1970, forKey: "lastReviewPromptTs")
+        Task { @MainActor in request() }
     }
 }
 

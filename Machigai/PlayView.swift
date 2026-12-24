@@ -28,6 +28,7 @@ struct PlayView: View {
     @State private var misses = 0
     @State private var hintUsed = false
     @State private var hintShown = false
+    @State private var hintOrigin: (r: Int, c: Int)? = nil
     @State private var stampOnCell = false
     @State private var showNext = false
     @State private var wrongIndex: Int? = nil
@@ -56,13 +57,13 @@ struct PlayView: View {
     }
 
     private var hintBlock: Set<Int> {
-        guard hintShown else { return [] }
-        let r = puzzle.oddIndex / puzzle.cols, c = puzzle.oddIndex % puzzle.cols
+        guard hintShown, let o = hintOrigin else { return [] }
         var s = Set<Int>()
-        for dr in -1...1 { for dc in -1...1 {
-            let rr = r + dr, cc = c + dc
-            if rr >= 0, rr < puzzle.rows, cc >= 0, cc < puzzle.cols { s.insert(rr * puzzle.cols + cc) }
-        } }
+        for rr in o.r...min(o.r + 2, puzzle.rows - 1) {
+            for cc in o.c...min(o.c + 2, puzzle.cols - 1) {
+                s.insert(rr * puzzle.cols + cc)
+            }
+        }
         return s
     }
 
@@ -171,14 +172,13 @@ struct PlayView: View {
     }
 
     private func hintFrameOverlay(cell: CGFloat, boardW: CGFloat) -> some View {
-        let r = puzzle.oddIndex / puzzle.cols, c = puzzle.oddIndex % puzzle.cols
-        let r0 = max(r - 1, 0), c0 = max(c - 1, 0)
-        let r1 = min(r + 1, puzzle.rows - 1), c1 = min(c + 1, puzzle.cols - 1)
-        let w = CGFloat(c1 - c0 + 1) * cell, h = CGFloat(r1 - r0 + 1) * cell
+        let o = hintOrigin ?? (r: 0, c: 0)
+        let r1 = min(o.r + 2, puzzle.rows - 1), c1 = min(o.c + 2, puzzle.cols - 1)
+        let w = CGFloat(c1 - o.c + 1) * cell, h = CGFloat(r1 - o.r + 1) * cell
         return RoundedRectangle(cornerRadius: 8)
             .stroke(Theme.ink, lineWidth: 1.5)
             .frame(width: w, height: h)
-            .position(x: CGFloat(c0) * cell + w / 2, y: CGFloat(r0) * cell + h / 2)
+            .position(x: CGFloat(o.c) * cell + w / 2, y: CGFloat(o.r) * cell + h / 2)
             .transition(.opacity)
     }
 
@@ -229,6 +229,7 @@ struct PlayView: View {
             Feedback.success(settings)
             withAnimation(reduceMotion ? Motion.fade(true) : Motion.stamp) { stampOnCell = true }
             Analytics.logEvent("puzzle_clear", parameters: ["tier": puzzle.pair.tier, "mode": "daily", "hint": hintUsed ? 1 : 0])
+            ReviewPrompter.noteDailyClear()
             let isFirstClearEver = store.data.days.values.allSatisfy { !$0.played && !$0.rescued }
             store.markCleared(key: dateKey, result: result, index: qIndex)
             if isFirstClearEver {
@@ -268,6 +269,10 @@ struct PlayView: View {
     private func useHint() {
         guard !hintUsed else { return }
         hintUsed = true
+        let r = puzzle.oddIndex / puzzle.cols, c = puzzle.oddIndex % puzzle.cols
+        let rLo = max(0, r - 2), rHi = min(r, max(0, puzzle.rows - 3))
+        let cLo = max(0, c - 2), cHi = min(c, max(0, puzzle.cols - 3))
+        hintOrigin = (r: Int.random(in: rLo...max(rLo, rHi)), c: Int.random(in: cLo...max(cLo, cHi)))
         Feedback.selection(settings)
         withAnimation(reduceMotion ? Motion.fade(true) : Motion.hintFrame) { hintShown = true }
     }
@@ -286,7 +291,7 @@ struct PlayView: View {
             }
             qIndex += 1
             phase = .answering
-            misses = 0; hintUsed = false; hintShown = false
+            misses = 0; hintUsed = false; hintShown = false; hintOrigin = nil
             stampOnCell = false; showNext = false
             questionStart = Date()
             gridOffset = reduceMotion ? 0 : 16

@@ -106,21 +106,25 @@ final class AdService: NSObject {
     @discardableResult
     func onResultShown() -> Bool {
         Analytics.logEvent("result_view", parameters: nil)
-        let today = DateUtil.todayKey()
-        let viewsKey = "resultViews-\(today)"
-        let views = d.integer(forKey: viewsKey) + 1
-        d.set(views, forKey: viewsKey)
+        // D0 (install calendar day): no forced ads, and the day does not count.
         guard !isD0 else { return false }
-        guard views % 2 == 0 else { return false }
+        // Persistent cross-day counter: a daily one-set player reaches every-2nd-view
+        // on their second day instead of never (the per-day key reset every morning).
+        let total = d.integer(forKey: "resultViewsTotal") + 1
+        d.set(total, forKey: "resultViewsTotal")
+        guard total % 2 == 0 else { return false }
         guard sessionInterstitials < 2 else { return false }
+        let today = DateUtil.todayKey()
         let shownKey = "interstitials-\(today)"
         guard d.integer(forKey: shownKey) < 4 else { return false }
-        if let last = lastInterstitialAt, Date().timeIntervalSince(last) < 180 { return false }
+        let lastTs = d.double(forKey: "lastInterstitialTs")
+        if lastTs > 0, Date().timeIntervalSince1970 - lastTs < 180 { return false }
         guard let ad = interstitial else { return false }
         ad.present(from: rootVC)
         interstitial = nil
         sessionInterstitials += 1
         lastInterstitialAt = Date()
+        d.set(Date().timeIntervalSince1970, forKey: "lastInterstitialTs")
         d.set(d.integer(forKey: shownKey) + 1, forKey: shownKey)
         Analytics.logEvent("interstitial_shown", parameters: nil)
         return true
