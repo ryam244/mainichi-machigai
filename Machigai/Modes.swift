@@ -5,7 +5,7 @@ import SwiftUI
 struct FreePlayView: View {
     @EnvironmentObject var store: Store
     @EnvironmentObject var settings: SettingsStore
-    @Environment(\.dismiss) private var dismiss
+    var onClose: () -> Void = {}
     @State private var mode: String? = nil   // "easy" | "normal" | "hard" | "ladder"
     @State private var puzzle: Puzzle? = nil
     @State private var stamp = false
@@ -23,7 +23,7 @@ struct FreePlayView: View {
                     Text(mode == nil ? "フリープレイ" : modeTitle)
                         .font(.system(size: 17, weight: .medium)).foregroundStyle(Theme.sub)
                     Spacer()
-                    Button { dismiss() } label: {
+                    Button { onClose() } label: {
                         Image(systemName: "xmark").font(.system(size: 18, weight: .medium)).foregroundStyle(Theme.ink)
                     }.buttonStyle(PressableButtonStyle(filled: false))
                 }
@@ -169,7 +169,7 @@ struct FreePlayView: View {
 struct TimeAttackView: View {
     @EnvironmentObject var store: Store
     @EnvironmentObject var settings: SettingsStore
-    @Environment(\.dismiss) private var dismiss
+    var onClose: () -> Void = {}
     @State private var phase: Phase = .ready
     @State private var puzzle: Puzzle? = nil
     @State private var stamp = false
@@ -187,7 +187,7 @@ struct TimeAttackView: View {
                     Text("タイムアタック")
                         .font(.system(size: 17, weight: .medium)).foregroundStyle(Theme.sub)
                     Spacer()
-                    Button { dismiss() } label: {
+                    Button { onClose() } label: {
                         Image(systemName: "xmark").font(.system(size: 18, weight: .medium)).foregroundStyle(Theme.ink)
                     }.buttonStyle(PressableButtonStyle(filled: false))
                 }
@@ -276,7 +276,7 @@ struct TimeAttackView: View {
                     .background(RoundedRectangle(cornerRadius: 14).fill(Theme.ink))
             }
             .buttonStyle(PressableButtonStyle(filled: true))
-            Button { dismiss() } label: {
+            Button { onClose() } label: {
                 Text("ホームへ")
                     .font(.system(size: 17, weight: .bold)).foregroundStyle(Theme.ink)
                     .frame(maxWidth: .infinity).padding(.vertical, 16)

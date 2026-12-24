@@ -17,9 +17,9 @@ struct PlayView: View {
     let dateKey: String
     @EnvironmentObject var store: Store
     @EnvironmentObject var settings: SettingsStore
-    @Environment(\.dismiss) private var dismiss
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     var onFinish: ([QuestionResult]) -> Void
+    var onClose: () -> Void = {}
 
     @State private var qIndex: Int
     @State private var results: [QuestionResult]
@@ -38,10 +38,12 @@ struct PlayView: View {
     enum Phase { case answering, cleared }
 
     init(puzzles: [Puzzle], dateKey: String, startIndex: Int, priorResults: [QuestionResult],
-         onFinish: @escaping ([QuestionResult]) -> Void) {
+         onFinish: @escaping ([QuestionResult]) -> Void,
+         onClose: @escaping () -> Void = {}) {
         self.puzzles = puzzles
         self.dateKey = dateKey
         self.onFinish = onFinish
+        self.onClose = onClose
         _qIndex = State(initialValue: startIndex)
         _results = State(initialValue: priorResults)
     }
@@ -96,7 +98,7 @@ struct PlayView: View {
                 .font(.system(size: 17, weight: .medium))
                 .foregroundStyle(Theme.sub)
             Spacer()
-            Button { dismiss() } label: {
+            Button { onClose() } label: {
                 Image(systemName: "xmark").font(.system(size: 18, weight: .medium)).foregroundStyle(Theme.ink)
             }
             .buttonStyle(PressableButtonStyle(filled: false))

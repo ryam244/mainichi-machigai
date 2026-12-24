@@ -124,15 +124,17 @@ struct HomeView: View {
                              startIndex: startIndex, priorResults: priorResults) { results in
                         session.results = results
                         path.append(.result)
+                    } onClose: {
+                        path = []
                     }
                 case .result:
                     ResultView(puzzles: session.puzzles, results: session.results) {
                         path = []
                     }
                 case .free:
-                    FreePlayView()
+                    FreePlayView { path = [] }
                 case .attack:
-                    TimeAttackView()
+                    TimeAttackView { path = [] }
                 }
             }
         }
