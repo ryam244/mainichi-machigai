@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 
 /// Session data shared with pushed views (reference type: destinations always read current values).
 final class SessionModel: ObservableObject {
@@ -34,18 +35,20 @@ struct ContentView: View {
     }
 
     private var tabBody: some View {
-        TabView(selection: $tab) {
+        ZStack {
             HomeView()
-                .tabItem { Label("ホーム", systemImage: "house") }
-                .tag(0)
+                .opacity(tab == 0 ? 1 : 0)
+                .allowsHitTesting(tab == 0)
             NavigationStack { CalendarView() }
-                .tabItem { Label("記録", systemImage: "calendar") }
-                .tag(1)
+                .opacity(tab == 1 ? 1 : 0)
+                .allowsHitTesting(tab == 1)
             NavigationStack { SettingsView() }
-                .tabItem { Label("設定", systemImage: "gearshape") }
-                .tag(2)
+                .opacity(tab == 2 ? 1 : 0)
+                .allowsHitTesting(tab == 2)
         }
-        .tint(Theme.ink)
+        .safeAreaInset(edge: .bottom, spacing: 0) {
+            TabBarC(selection: $tab)
+        }
         .onAppear {
             let args = ProcessInfo.processInfo.arguments
             if args.contains("-tab2") { tab = 1 }
@@ -208,5 +211,62 @@ struct HomeView: View {
         session.puzzles = set
         if !today.completed { store.beginSet(key: todayKey) }
         path.append(.play)
+    }
+}
+
+
+// MARK: - Bottom navigation (Plan C: standard bar + vermillion ring on selection)
+
+struct TabBarC: View {
+    @Binding var selection: Int
+    @EnvironmentObject var settings: SettingsStore
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Namespace private var ringNS
+
+    private let items: [(icon: String, label: String)] = [
+        ("house", "ホーム"), ("calendar", "記録"), ("gearshape", "設定")
+    ]
+
+    var body: some View {
+        VStack(spacing: 0) {
+            Rectangle().fill(Theme.border).frame(height: 1)
+            HStack(spacing: 0) {
+                ForEach(items.indices, id: \.self) { i in
+                    Button {
+                        if selection != i {
+                            selection = i
+                            if settings.vibrationOn {
+                                UISelectionFeedbackGenerator().selectionChanged()
+                            }
+                        }
+                    } label: {
+                        VStack(spacing: 3) {
+                            ZStack {
+                                if selection == i {
+                                    Circle()
+                                        .stroke(Theme.vermillion, lineWidth: 2)
+                                        .frame(width: 42, height: 42)
+                                        .matchedGeometryEffect(id: "tabRing", in: ringNS)
+                                }
+                                Image(systemName: items[i].icon)
+                                    .font(.system(size: 21, weight: .medium))
+                                    .foregroundStyle(selection == i ? Theme.ink : Theme.sub)
+                            }
+                            .frame(height: 42)
+                            Text(items[i].label)
+                                .font(.system(size: 10, weight: selection == i ? .semibold : .regular))
+                                .foregroundStyle(selection == i ? Theme.ink : Theme.sub)
+                        }
+                        .frame(maxWidth: .infinity)
+                        .contentShape(Rectangle())
+                    }
+                    .buttonStyle(.plain)
+                }
+            }
+            .padding(.top, 6)
+            .padding(.bottom, 2)
+            .animation(reduceMotion ? Motion.fade(true) : Motion.tabRing, value: selection)
+        }
+        .background(Theme.paper)
     }
 }

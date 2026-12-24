@@ -22,6 +22,7 @@ enum Motion {
     static let resultSheet = Animation.spring(response: 0.45, dampingFraction: 0.92)
     static let hintFrame = Animation.spring(response: 0.24, dampingFraction: 1.0)
     static let buttonRelease = Animation.spring(response: 0.25, dampingFraction: 0.85)
+    static let tabRing = Animation.spring(response: 0.35, dampingFraction: 0.8)
     static func fade(_ reduceMotion: Bool) -> Animation { .easeInOut(duration: reduceMotion ? 0.18 : 0.2) }
 }
 
