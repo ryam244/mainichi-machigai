@@ -11,8 +11,8 @@ final class SettingsStore: ObservableObject {
     init() {
         let d = UserDefaults.standard
         largeText = d.bool(forKey: "largeText")
-        soundOn = d.bool(forKey: "soundOn")          // mock default: OFF
-        vibrationOn = d.bool(forKey: "vibrationOn")  // mock default: OFF
+        soundOn = d.bool(forKey: "soundOn")          // default: OFF (public-space consideration)
+        vibrationOn = d.object(forKey: "vibrationOn") == nil ? true : d.bool(forKey: "vibrationOn")  // default: ON (stamp feel is core; decided 2026-12-24)
         notifyOn = d.object(forKey: "notifyOn") == nil ? true : d.bool(forKey: "notifyOn")
         notifyMinutes = d.object(forKey: "notifyMinutes") == nil ? 8 * 60 : d.integer(forKey: "notifyMinutes")
     }
