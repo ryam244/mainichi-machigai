@@ -94,7 +94,7 @@ struct SettingsView: View {
                         Divider().background(Theme.border)
                         navRow("利用規約") { LegalView(title: "利用規約", bodyText: LegalText.terms) }
                         Divider().background(Theme.border)
-                        Link(destination: URL(string: "https://staywork.net/")!) {
+                        Link(destination: URL(string: "https://ryam244.github.io/mainichi-machigai/")!) {
                             HStack {
                                 Text("お問い合わせ（公式サイト）").font(.system(size: 16, weight: .medium)).foregroundStyle(Theme.ink)
                                 Spacer()
