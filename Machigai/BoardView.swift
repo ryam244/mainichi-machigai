@@ -5,6 +5,7 @@ import SwiftUI
 struct BoardView: View {
     let puzzle: Puzzle
     var correctStamp: Bool = false
+    var maxHeight: CGFloat? = nil
     var onTap: (Int) -> Void
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var wrongIndex: Int? = nil
@@ -12,8 +13,10 @@ struct BoardView: View {
     @EnvironmentObject var settings: SettingsStore
 
     var body: some View {
-        let boardW = min(UIScreen.main.bounds.width - 40, 430)
-        let cell = boardW / CGFloat(puzzle.cols)
+        let widthW = min(UIScreen.main.bounds.width - 40, 430)
+        let cell = min(widthW / CGFloat(puzzle.cols),
+                       (maxHeight ?? .greatestFiniteMagnitude) / CGFloat(puzzle.rows))
+        let boardW = cell * CGFloat(puzzle.cols)
         ZStack {
             RoundedRectangle(cornerRadius: 18).fill(Theme.card)
                 .shadow(color: Theme.border.opacity(0.7), radius: 2, y: 1)

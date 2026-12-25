@@ -68,20 +68,22 @@ struct PlayView: View {
     }
 
     var body: some View {
-        ZStack {
-            Theme.paper.ignoresSafeArea()
+        GeometryReader { geo in
             VStack(spacing: 0) {
-                header
-                stampsRow.padding(.top, 18)
-                Text("1つだけ違う字があります")
-                    .font(.system(size: 17, weight: .medium))
-                    .foregroundStyle(Theme.ink)
-                    .padding(.top, 16)
-                gridCard.padding(.top, 18)
-                Spacer(minLength: 12)
-                bottomArea
-            }
+                    header
+                    stampsRow.padding(.top, 18)
+                    Text("1つだけ違う字があります")
+                        .font(.system(size: 17, weight: .medium))
+                        .foregroundStyle(Theme.ink)
+                        .padding(.top, 16)
+                    gridCard(boardW: fittedBoardW(geo.size)).padding(.top, 18)
+                    Spacer(minLength: 12)
+                    bottomArea
+                }
             .padding(.horizontal, 20)
+            .padding(.bottom, 68)
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
+            .background(Theme.paper.ignoresSafeArea())
         }
         .navigationBarHidden(true)
         .onAppear {
@@ -91,6 +93,17 @@ struct PlayView: View {
         .onChange(of: qIndex) { _, _ in
             Analytics.logEvent("puzzle_start", parameters: ["tier": puzzle.pair.tier, "mode": "daily"])
         }
+    }
+
+    /// Board width fitted to BOTH the screen width and the visible height, so the
+    /// bottom button (hint / next) can never be pushed under the tab bar on tall
+    /// boards (e.g. 6 cols x 8 rows). Measured chrome above/below the board is
+    /// ~307pt on a 759pt layout (budget 320 leaves slack for the spacer).
+    private func fittedBoardW(_ size: CGSize) -> CGFloat {
+        let widthW = min(size.width - 40, 430)
+        let heightCell = max(30, (size.height - 320)) / CGFloat(puzzle.rows)
+        let cell = min(widthW / CGFloat(puzzle.cols), heightCell)
+        return cell * CGFloat(puzzle.cols)
     }
 
     private var header: some View {
@@ -122,8 +135,7 @@ struct PlayView: View {
         return .upcoming
     }
 
-    private var gridCard: some View {
-        let boardW = min(UIScreen.main.bounds.width - 40, 430)
+    private func gridCard(boardW: CGFloat) -> some View {
         let cell = boardW / CGFloat(puzzle.cols)
         return ZStack {
             RoundedRectangle(cornerRadius: 18).fill(Theme.card)

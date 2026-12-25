@@ -16,9 +16,7 @@ struct FreePlayView: View {
     @State private var seed: UInt64 = UInt64(Date().timeIntervalSince1970)
 
     var body: some View {
-        ZStack {
-            Theme.paper.ignoresSafeArea()
-            VStack(spacing: 0) {
+        VStack(spacing: 0) {
                 HStack {
                     Text(mode == nil ? "フリープレイ" : modeTitle)
                         .font(.system(size: 17, weight: .medium)).foregroundStyle(Theme.sub)
@@ -35,7 +33,9 @@ struct FreePlayView: View {
                 }
             }
             .padding(.horizontal, 20)
-        }
+            .padding(.bottom, 68)
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
+            .background(Theme.paper.ignoresSafeArea())
         .navigationBarHidden(true)
     }
 
@@ -96,6 +96,7 @@ struct FreePlayView: View {
     }
 
     private func playArea(mode: String) -> some View {
+        GeometryReader { geo in
         VStack(spacing: 0) {
             if mode == "ladder" {
                 Text("レベル \(ladderStep + 1) / \(FreeGenerator.ladder.count)")
@@ -105,7 +106,7 @@ struct FreePlayView: View {
                 .font(.system(size: 17, weight: .medium)).foregroundStyle(Theme.ink)
                 .padding(.top, 14)
             if let puzzle {
-                BoardView(puzzle: puzzle, correctStamp: stamp) { idx in tap(idx, mode: mode) }
+                BoardView(puzzle: puzzle, correctStamp: stamp, maxHeight: geo.size.height - 280) { idx in tap(idx, mode: mode) }
                     .padding(.top, 18)
             }
             Spacer(minLength: 12)
@@ -129,7 +130,8 @@ struct FreePlayView: View {
             }
             .padding(.bottom, 24)
         }
-    }
+        }
+        }
 
     private func deal() {
         seed = seed &+ 1
@@ -180,9 +182,7 @@ struct TimeAttackView: View {
     enum Phase { case ready, playing, finished }
 
     var body: some View {
-        ZStack {
-            Theme.paper.ignoresSafeArea()
-            VStack(spacing: 0) {
+        VStack(spacing: 0) {
                 HStack {
                     Text("タイムアタック")
                         .font(.system(size: 17, weight: .medium)).foregroundStyle(Theme.sub)
@@ -199,7 +199,9 @@ struct TimeAttackView: View {
                 }
             }
             .padding(.horizontal, 20)
-        }
+            .padding(.bottom, 68)
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
+            .background(Theme.paper.ignoresSafeArea())
         .navigationBarHidden(true)
     }
 
@@ -252,7 +254,8 @@ struct TimeAttackView: View {
             .frame(height: 40)
             .padding(.top, 12)
             if let puzzle {
-                BoardView(puzzle: puzzle, correctStamp: stamp) { idx in tap(idx) }
+                BoardView(puzzle: puzzle, correctStamp: stamp,
+                          maxHeight: UIScreen.main.bounds.height - 330) { idx in tap(idx) }
                     .padding(.top, 10)
             }
             Spacer()
