@@ -5,11 +5,14 @@ import SwiftUI
 struct BoardView: View {
     let puzzle: Puzzle
     var correctStamp: Bool = false
+    var showMissPenalty: Bool = false
     var maxHeight: CGFloat? = nil
     var onTap: (Int) -> Void
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var wrongIndex: Int? = nil
     @State private var wrongDip: CGFloat = 1.0
+    @State private var penaltyIndex: Int? = nil
+    @State private var penaltyToken = 0
     @EnvironmentObject var settings: SettingsStore
 
     var body: some View {
@@ -50,6 +53,15 @@ struct BoardView: View {
                     .padding(3)
                     .transition(.scale.combined(with: .opacity))
                 }
+                if showMissPenalty && penaltyIndex == idx {
+                    Text("+3秒")
+                        .font(.system(size: max(11, cell * 0.26), weight: .bold))
+                        .foregroundStyle(Theme.ink)
+                        .padding(.horizontal, 5).padding(.vertical, 2)
+                        .background(Capsule().fill(Theme.pressBg))
+                        .offset(y: -cell * 0.34)
+                        .transition(.opacity.combined(with: .move(edge: .top)))
+                }
             }
             .frame(width: cell, height: cell)
             .scaleEffect(idx == wrongIndex ? wrongDip : 1.0)
@@ -60,6 +72,15 @@ struct BoardView: View {
 
     private func dip(_ idx: Int) {
         Feedback.soft(settings)
+        if showMissPenalty {
+            penaltyIndex = idx
+            penaltyToken += 1
+            let token = penaltyToken
+            Task {
+                try? await Task.sleep(nanoseconds: 800_000_000)
+                if penaltyToken == token { penaltyIndex = nil }
+            }
+        }
         guard !reduceMotion else { return }
         wrongIndex = idx
         withAnimation(Motion.wrongDip) { wrongDip = 0.96 }

@@ -106,7 +106,7 @@ struct FreePlayView: View {
                 .font(.system(size: 17, weight: .medium)).foregroundStyle(Theme.ink)
                 .padding(.top, 14)
             if let puzzle {
-                BoardView(puzzle: puzzle, correctStamp: stamp, maxHeight: geo.size.height - 280) { idx in tap(idx, mode: mode) }
+                BoardView(puzzle: puzzle, correctStamp: stamp, showMissPenalty: true, maxHeight: geo.size.height - 280) { idx in tap(idx, mode: mode) }
                     .padding(.top, 18)
             }
             Spacer(minLength: 12)
@@ -149,7 +149,7 @@ struct FreePlayView: View {
     private func tap(_ idx: Int, mode: String) {
         guard let puzzle, !stamp else { return }
         if idx == puzzle.oddIndex {
-            let sec = Date().timeIntervalSince(start)
+            let sec = Date().timeIntervalSince(start) + Double(misses * 3)
             Feedback.success(settings)
             withAnimation(Motion.stamp) { stamp = true }
             store.recordFree(pairId: puzzle.pair.id, mode: mode, seconds: sec, misses: misses)

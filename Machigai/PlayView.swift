@@ -29,6 +29,8 @@ struct PlayView: View {
     @State private var hintUsed = false
     @State private var hintShown = false
     @State private var setHintUsed = false
+    @State private var missFlash: Int? = nil
+    @State private var missFlashToken = 0
     @State private var hintNotice: String? = nil
     @State private var hintOrigin: (r: Int, c: Int)? = nil
     @State private var stampOnCell = false
@@ -176,6 +178,15 @@ struct PlayView: View {
                     .padding(3)
                     .transition(.scale.combined(with: .opacity))
                 }
+                if missFlash == idx {
+                    Text("+3秒")
+                        .font(.system(size: max(11, cell * 0.26), weight: .bold))
+                        .foregroundStyle(Theme.ink)
+                        .padding(.horizontal, 5).padding(.vertical, 2)
+                        .background(Capsule().fill(Theme.pressBg))
+                        .offset(y: -cell * 0.34)
+                        .transition(.opacity.combined(with: .move(edge: .top)))
+                }
             }
             .frame(width: cell, height: cell)
             .scaleEffect(idx == wrongIndex ? wrongDip : 1.0)
@@ -237,7 +248,7 @@ struct PlayView: View {
     private func tapCell(_ idx: Int) {
         guard phase == .answering else { return }
         if idx == puzzle.oddIndex {
-            let sec = Date().timeIntervalSince(questionStart)
+            let sec = Date().timeIntervalSince(questionStart) + Double(misses * 3)
             let result = QuestionResult(seconds: sec, misses: misses, hintUsed: hintUsed)
             phase = .cleared
             Feedback.success(settings)
@@ -260,6 +271,13 @@ struct PlayView: View {
         } else {
             misses += 1
             Feedback.soft(settings)
+            missFlash = idx
+            missFlashToken += 1
+            let token = missFlashToken
+            Task {
+                try? await Task.sleep(nanoseconds: 800_000_000)
+                if missFlashToken == token { missFlash = nil }
+            }
             wrongIndex = idx
             if !reduceMotion {
                 withAnimation(Motion.wrongDip) { wrongDip = 0.96 }
@@ -314,7 +332,7 @@ struct PlayView: View {
             }
             qIndex += 1
             phase = .answering
-            misses = 0; hintUsed = false; hintShown = false; hintOrigin = nil
+            misses = 0; hintUsed = false; hintShown = false; hintOrigin = nil; missFlash = nil
             stampOnCell = false; showNext = false
             questionStart = Date()
             gridOffset = reduceMotion ? 0 : 16
