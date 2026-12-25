@@ -108,7 +108,9 @@ struct SettingsView: View {
                         .font(.system(size: 13)).foregroundStyle(Theme.sub)
                         .padding(.top, 2)
                 }
-                .padding(20)
+                .padding(.horizontal, 20)
+                .padding(.top, 20)
+                .padding(.bottom, 88)
             }
         }
         .navigationBarHidden(true)

@@ -77,7 +77,7 @@ struct ResultView: View {
                     }
                     .buttonStyle(PressableButtonStyle(filled: false))
                     .padding(.top, 12)
-                    .padding(.bottom, 32)
+                    .padding(.bottom, 100)
                 }
                 .padding(.horizontal, 20)
             }

@@ -28,6 +28,8 @@ struct PlayView: View {
     @State private var misses = 0
     @State private var hintUsed = false
     @State private var hintShown = false
+    @State private var setHintUsed = false
+    @State private var hintNotice: String? = nil
     @State private var hintOrigin: (r: Int, c: Int)? = nil
     @State private var stampOnCell = false
     @State private var showNext = false
@@ -212,19 +214,19 @@ struct PlayView: View {
             } else {
                 Button {
                     AdService.shared.showRewarded { earned in
-                        if earned { useHint() }
+                        if earned { useHint() } else { showHintNotice() }
                     }
                 } label: {
                     Text("ヒント ― 範囲をしぼる")
                         .font(.system(size: 17, weight: .bold))
-                        .foregroundStyle(hintUsed ? Theme.ringUnused : Theme.ink)
+                        .foregroundStyle(hintUsed || setHintUsed ? Theme.ringUnused : Theme.ink)
                         .frame(maxWidth: .infinity).padding(.vertical, 16)
-                        .background(RoundedRectangle(cornerRadius: 14).stroke(hintUsed ? Theme.border : Theme.ink, lineWidth: 1.5))
+                        .background(RoundedRectangle(cornerRadius: 14).stroke(hintUsed || setHintUsed ? Theme.border : Theme.ink, lineWidth: 1.5))
                 }
                 .buttonStyle(PressableButtonStyle(filled: false))
-                .disabled(hintUsed)
-                Text("広告を見ると使えます（1セット1回）")
-                    .font(.system(size: 13)).foregroundStyle(Theme.sub)
+                .disabled(hintUsed || setHintUsed)
+                Text(hintNotice ?? (setHintUsed && !hintUsed ? "ヒントは1セットに1回までです" : "広告を見ると使えます（1セット1回）"))
+                    .font(.system(size: 13)).foregroundStyle(hintNotice != nil ? Theme.vermillion : Theme.sub)
             }
         }
         .padding(.bottom, 24)
@@ -278,9 +280,18 @@ struct PlayView: View {
         return results + [latest]
     }
 
+    private func showHintNotice() {
+        hintNotice = "広告が表示できず、ヒントを使えませんでした"
+        Task {
+            try? await Task.sleep(nanoseconds: 3_500_000_000)
+            hintNotice = nil
+        }
+    }
+
     private func useHint() {
         guard !hintUsed else { return }
         hintUsed = true
+        setHintUsed = true
         let r = puzzle.oddIndex / puzzle.cols, c = puzzle.oddIndex % puzzle.cols
         let rLo = max(0, r - 2), rHi = min(r, max(0, puzzle.rows - 3))
         let cLo = max(0, c - 2), cHi = min(c, max(0, puzzle.cols - 3))

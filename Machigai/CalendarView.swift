@@ -63,7 +63,9 @@ struct CalendarView: View {
                     }
                     Spacer(minLength: 8)
                 }
-                .padding(20)
+                .padding(.horizontal, 20)
+                .padding(.top, 20)
+                .padding(.bottom, 88)
             }
         }
         .navigationBarHidden(true)
