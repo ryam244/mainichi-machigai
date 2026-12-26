@@ -56,7 +56,7 @@ struct PlayView: View {
     private var puzzle: Puzzle {
         // Defensive: never subscript out of range even if reached with empty data.
         puzzles.indices.contains(qIndex) ? puzzles[qIndex] : puzzles.first ?? Puzzle(
-            pair: PairItem(id: 0, base: "大", odd: "太", script: "kanji", tier: 1, minCellPt: 40, note: ""),
+            pair: PairItem(id: 0, base: "大", odd: "太", script: "kanji", tier: 1, minCellPt: 40, note: "", subtle: false),
             cols: 4, rows: 5, oddIndex: 0, displayBase: "大", displayOdd: "太")
     }
 

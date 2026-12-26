@@ -9,7 +9,8 @@
   "note": "点の有無",
   "diff80": 0.5268,
   "diff28": 0.5505,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 2,
@@ -21,7 +22,8 @@
   "note": "点の位置",
   "diff80": 0.5053,
   "diff28": 0.5429,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 3,
@@ -33,7 +35,8 @@
   "note": "点の位置（右上／左上）",
   "diff80": 0.6834,
   "diff28": 0.7143,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 4,
@@ -45,7 +48,8 @@
   "note": "はらいの交差",
   "diff80": 0.6074,
   "diff28": 0.5323,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 5,
@@ -57,7 +61,8 @@
   "note": "横長で扁平",
   "diff80": 0.616,
   "diff28": 0.6571,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 6,
@@ -69,7 +74,8 @@
   "note": "横線の本数",
   "diff80": 0.4925,
   "diff28": 0.4067,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 7,
@@ -81,7 +87,8 @@
   "note": "上に撇が付く",
   "diff80": 0.7452,
   "diff28": 0.5333,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 8,
@@ -93,7 +100,8 @@
   "note": "下の横線",
   "diff80": 0.7091,
   "diff28": 0.7854,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 9,
@@ -105,7 +113,8 @@
   "note": "臼は中の線が斜め",
   "diff80": 0.7566,
   "diff28": 0.7187,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 10,
@@ -117,7 +126,8 @@
   "note": "下の横線（逆方向）",
   "diff80": 0.7091,
   "diff28": 0.7854,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 11,
@@ -129,7 +139,8 @@
   "note": "上の撇の有無",
   "diff80": 0.7254,
   "diff28": 0.5489,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 12,
@@ -141,7 +152,8 @@
   "note": "縦線の曲がり",
   "diff80": 0.701,
   "diff28": 0.7287,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 13,
@@ -153,7 +165,8 @@
   "note": "縦線の曲がり（逆）",
   "diff80": 0.6254,
   "diff28": 0.6565,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 14,
@@ -165,7 +178,8 @@
   "note": "横線の長短が逆",
   "diff80": 0.4161,
   "diff28": 0.6729,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 15,
@@ -177,7 +191,8 @@
   "note": "横線の長短が逆",
   "diff80": 0.1979,
   "diff28": 0.2251,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 16,
@@ -189,7 +204,8 @@
   "note": "下の横線",
   "diff80": 0.4767,
   "diff28": 0.5848,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 17,
@@ -201,7 +217,8 @@
   "note": "上に撇が付く",
   "diff80": 0.7556,
   "diff28": 0.7258,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 18,
@@ -213,7 +230,8 @@
   "note": "点の有無",
   "diff80": 0.3472,
   "diff28": 0.2788,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 19,
@@ -225,7 +243,8 @@
   "note": "上の点",
   "diff80": 0.8285,
   "diff28": 0.8753,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 20,
@@ -237,7 +256,8 @@
   "note": "縦線のはみ出し",
   "diff80": 0.7398,
   "diff28": 0.7227,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 21,
@@ -249,7 +269,8 @@
   "note": "横線の長短",
   "diff80": 0.8308,
   "diff28": 0.8599,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 22,
@@ -261,7 +282,8 @@
   "note": "上の撇",
   "diff80": 0.3729,
   "diff28": 0.4613,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 23,
@@ -273,7 +295,8 @@
   "note": "縦線のはみ出し（上）",
   "diff80": 0.7171,
   "diff28": 0.7846,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 24,
@@ -285,7 +308,8 @@
   "note": "縦線のはみ出し（下）",
   "diff80": 0.6711,
   "diff28": 0.7483,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 25,
@@ -297,7 +321,8 @@
   "note": "縦線のはみ出し（上下）",
   "diff80": 0.734,
   "diff28": 0.7974,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 26,
@@ -309,7 +334,8 @@
   "note": "申は縦線が上下に突き抜ける",
   "diff80": 0.7682,
   "diff28": 0.8383,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 27,
@@ -321,7 +347,8 @@
   "note": "目の横線の有無",
   "diff80": 0.517,
   "diff28": 0.5429,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 28,
@@ -333,7 +360,8 @@
   "note": "下の点",
   "diff80": 0.5478,
   "diff28": 0.5387,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 29,
@@ -345,7 +373,8 @@
   "note": "二重の枠",
   "diff80": 0.885,
   "diff28": 0.8619,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 30,
@@ -357,7 +386,8 @@
   "note": "真ん中：一と王",
   "diff80": 0.3715,
   "diff28": 0.281,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 31,
@@ -369,7 +399,8 @@
   "note": "縦線の閉じ具合",
   "diff80": 0.2974,
   "diff28": 0.1771,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 32,
@@ -381,7 +412,8 @@
   "note": "縦線の長さ",
   "diff80": 0.3845,
   "diff28": 0.2847,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 33,
@@ -393,7 +425,8 @@
   "note": "縦線の長さ（大）",
   "diff80": 0.2552,
   "diff28": 0.2158,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 34,
@@ -405,7 +438,8 @@
   "note": "内部の横線",
   "diff80": 0.5809,
   "diff28": 0.6067,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 35,
@@ -417,7 +451,8 @@
   "note": "点の有無",
   "diff80": 0.1352,
   "diff28": 0.102,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 36,
@@ -429,7 +464,8 @@
   "note": "戍は中に短い横線",
   "diff80": 0.5737,
   "diff28": 0.6336,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 37,
@@ -441,7 +477,8 @@
   "note": "点の有無",
   "diff80": 0.3637,
   "diff28": 0.3229,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 38,
@@ -453,7 +490,8 @@
   "note": "はらいの形",
   "diff80": 0.7996,
   "diff28": 0.8187,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 39,
@@ -465,7 +503,8 @@
   "note": "点の有無",
   "diff80": 0.5886,
   "diff28": 0.6328,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 40,
@@ -477,7 +516,8 @@
   "note": "上の点",
   "diff80": 0.808,
   "diff28": 0.8268,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 41,
@@ -489,7 +529,8 @@
   "note": "下部（十／干）",
   "diff80": 0.7584,
   "diff28": 0.6953,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 42,
@@ -501,7 +542,8 @@
   "note": "右下の月／目",
   "diff80": 0.4687,
   "diff28": 0.4882,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 43,
@@ -513,7 +555,8 @@
   "note": "偏：彳（ぎょうにんべん）と扌（てへん）",
   "diff80": 0.488,
   "diff28": 0.5514,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 44,
@@ -525,7 +568,8 @@
   "note": "偏の違い（さんずい／にすい）",
   "diff80": 0.4385,
   "diff28": 0.6597,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 45,
@@ -537,7 +581,8 @@
   "note": "横線の本数",
   "diff80": 0.8076,
   "diff28": 0.8114,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 46,
@@ -549,7 +594,8 @@
   "note": "左下の曲がり",
   "diff80": 0.6961,
   "diff28": 0.7751,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 47,
@@ -561,7 +607,8 @@
   "note": "横線のはみ出し",
   "diff80": 0.7995,
   "diff28": 0.7824,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 48,
@@ -573,7 +620,8 @@
   "note": "右は撇が横線の上から始まる",
   "diff80": 0.7655,
   "diff28": 0.7701,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 49,
@@ -585,7 +633,8 @@
   "note": "上部の点／左",
   "diff80": 0.7834,
   "diff28": 0.7551,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 50,
@@ -597,7 +646,8 @@
   "note": "下：又と月",
   "diff80": 0.8079,
   "diff28": 0.8427,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 51,
@@ -609,7 +659,8 @@
   "note": "内部の点と撇",
   "diff80": 0.7765,
   "diff28": 0.6913,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 52,
@@ -621,7 +672,8 @@
   "note": "内部の点",
   "diff80": 0.802,
   "diff28": 0.7836,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 53,
@@ -633,7 +685,8 @@
   "note": "点の有無と形",
   "diff80": 0.756,
   "diff28": 0.7973,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 54,
@@ -645,7 +698,8 @@
   "note": "下の横線",
   "diff80": 0.7233,
   "diff28": 0.6935,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 55,
@@ -657,7 +711,8 @@
   "note": "内部の点",
   "diff80": 0.5172,
   "diff28": 0.6292,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 56,
@@ -669,7 +724,8 @@
   "note": "扁平さと線",
   "diff80": 0.7582,
   "diff28": 0.7925,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 57,
@@ -681,7 +737,8 @@
   "note": "上の撇",
   "diff80": 0.5807,
   "diff28": 0.5775,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 58,
@@ -693,7 +750,8 @@
   "note": "内部の形（逆）",
   "diff80": 0.7566,
   "diff28": 0.7187,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 59,
@@ -705,7 +763,8 @@
   "note": "横線の位置",
   "diff80": 0.9243,
   "diff28": 0.9353,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 60,
@@ -717,7 +776,8 @@
   "note": "魚は下に田と横線",
   "diff80": 0.7,
   "diff28": 0.6138,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 61,
@@ -729,7 +789,8 @@
   "note": "偏の有無",
   "diff80": 0.772,
   "diff28": 0.8082,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 62,
@@ -741,7 +802,8 @@
   "note": "右側：市と未",
   "diff80": 0.6305,
   "diff28": 0.5781,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 63,
@@ -753,7 +815,8 @@
   "note": "偏の有無",
   "diff80": 0.8021,
   "diff28": 0.8137,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 64,
@@ -765,7 +828,8 @@
   "note": "偏の有無（木）",
   "diff80": 0.8202,
   "diff28": 0.7827,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 65,
@@ -777,7 +841,8 @@
   "note": "偏の違い（木／女）",
   "diff80": 0.5384,
   "diff28": 0.4687,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 66,
@@ -789,7 +854,8 @@
   "note": "下部（儿／牛）",
   "diff80": 0.7607,
   "diff28": 0.7698,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 67,
@@ -801,7 +867,8 @@
   "note": "先は下が儿（足が2本）",
   "diff80": 0.7968,
   "diff28": 0.8468,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 68,
@@ -813,7 +880,8 @@
   "note": "左の撇",
   "diff80": 0.5521,
   "diff28": 0.7105,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 69,
@@ -825,7 +893,8 @@
   "note": "下に力が付く",
   "diff80": 0.7345,
   "diff28": 0.7607,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 70,
@@ -837,7 +906,8 @@
   "note": "撇の追加",
   "diff80": 0.5963,
   "diff28": 0.6225,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 71,
@@ -849,7 +919,8 @@
   "note": "心の位置",
   "diff80": 0.9025,
   "diff28": 0.9232,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 72,
@@ -861,7 +932,8 @@
   "note": "応は中に心、広は中にム",
   "diff80": 0.7166,
   "diff28": 0.778,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 73,
@@ -873,7 +945,8 @@
   "note": "店は广（まだれ）が付く",
   "diff80": 0.7971,
   "diff28": 0.8137,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 74,
@@ -885,7 +958,8 @@
   "note": "下の口の位置",
   "diff80": 0.516,
   "diff28": 0.604,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 75,
@@ -897,7 +971,8 @@
   "note": "横線のはみ出し（逆）",
   "diff80": 0.6365,
   "diff28": 0.6783,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 76,
@@ -909,7 +984,8 @@
   "note": "下：工と口",
   "diff80": 0.9031,
   "diff28": 0.9158,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 77,
@@ -921,7 +997,8 @@
   "note": "上の×",
   "diff80": 0.7641,
   "diff28": 0.7106,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 78,
@@ -933,7 +1010,8 @@
   "note": "上の点",
   "diff80": 0.7622,
   "diff28": 0.82,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 79,
@@ -945,7 +1023,8 @@
   "note": "偏：さんずいと日",
   "diff80": 0.5048,
   "diff28": 0.4672,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 80,
@@ -957,7 +1036,8 @@
   "note": "偏の違い（言／水）",
   "diff80": 0.6368,
   "diff28": 0.5494,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 81,
@@ -969,7 +1049,8 @@
   "note": "偏：りっしんべんとさんずい",
   "diff80": 0.4942,
   "diff28": 0.5141,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 82,
@@ -981,7 +1062,8 @@
   "note": "偏の違い（日／手）",
   "diff80": 0.5804,
   "diff28": 0.5737,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 83,
@@ -993,7 +1075,8 @@
   "note": "偏の違い（言／手）",
   "diff80": 0.6277,
   "diff28": 0.6594,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 84,
@@ -1005,7 +1088,8 @@
   "note": "右側：泉と彖",
   "diff80": 0.5802,
   "diff28": 0.5462,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 85,
@@ -1017,7 +1101,8 @@
   "note": "右側：会と合",
   "diff80": 0.411,
   "diff28": 0.3181,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 86,
@@ -1029,7 +1114,8 @@
   "note": "右側：売と充",
   "diff80": 0.5055,
   "diff28": 0.3942,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 87,
@@ -1041,7 +1127,8 @@
   "note": "内部（口／日）",
   "diff80": 0.4528,
   "diff28": 0.4857,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 88,
@@ -1053,7 +1140,8 @@
   "note": "内部（耳／口）",
   "diff80": 0.55,
   "diff28": 0.4132,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 89,
@@ -1065,7 +1153,8 @@
   "note": "売は上に士、買は下に貝",
   "diff80": 0.7577,
   "diff28": 0.7554,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 90,
@@ -1077,7 +1166,8 @@
   "note": "偏：言と糸",
   "diff80": 0.5234,
   "diff28": 0.482,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 91,
@@ -1089,7 +1179,8 @@
   "note": "右側：吾と舌",
   "diff80": 0.6855,
   "diff28": 0.6248,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 92,
@@ -1101,7 +1192,8 @@
   "note": "下部（木／見）",
   "diff80": 0.6738,
   "diff28": 0.6823,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 93,
@@ -1113,7 +1205,8 @@
   "note": "左側：立＋木と雚",
   "diff80": 0.6264,
   "diff28": 0.6123,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 94,
@@ -1125,7 +1218,8 @@
   "note": "右側：見と力",
   "diff80": 0.6697,
   "diff28": 0.6778,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 95,
@@ -1137,7 +1231,8 @@
   "note": "働は左にイ（にんべん）",
   "diff80": 0.7199,
   "diff28": 0.7336,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 96,
@@ -1149,7 +1244,8 @@
   "note": "偏：イ（にんべん）と忄（りっしんべん）",
   "diff80": 0.3772,
   "diff28": 0.3608,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 97,
@@ -1161,7 +1257,8 @@
   "note": "偏の有無",
   "diff80": 0.7332,
   "diff28": 0.7085,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 98,
@@ -1173,7 +1270,8 @@
   "note": "上部の形",
   "diff80": 0.6924,
   "diff28": 0.6922,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 99,
@@ -1185,7 +1283,8 @@
   "note": "雪は下がヨ（彗の上）",
   "diff80": 0.7111,
   "diff28": 0.7582,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 100,
@@ -1197,7 +1296,8 @@
   "note": "雪は下にヨがある",
   "diff80": 0.6715,
   "diff28": 0.5566,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 101,
@@ -1209,7 +1309,8 @@
   "note": "合は中に口、会は下にム",
   "diff80": 0.5276,
   "diff28": 0.5227,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 102,
@@ -1221,7 +1322,8 @@
   "note": "合は下が口",
   "diff80": 0.4891,
   "diff28": 0.5117,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 103,
@@ -1233,7 +1335,8 @@
   "note": "金は下に王と点2つ",
   "diff80": 0.5853,
   "diff28": 0.58,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 104,
@@ -1245,7 +1348,8 @@
   "note": "命は下に卩が付く",
   "diff80": 0.8338,
   "diff28": 0.7906,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 105,
@@ -1257,7 +1361,8 @@
   "note": "左側（日／月）",
   "diff80": 0.7855,
   "diff28": 0.8055,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 106,
@@ -1269,7 +1374,8 @@
   "note": "朋は月が2つ、服は右に卩と又",
   "diff80": 0.7985,
   "diff28": 0.7634,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 107,
@@ -1281,7 +1387,8 @@
   "note": "韓は右下に韋、朝は右下に月",
   "diff80": 0.7348,
   "diff28": 0.7022,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 108,
@@ -1293,7 +1400,8 @@
   "note": "左上の形",
   "diff80": 0.7569,
   "diff28": 0.6986,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 109,
@@ -1305,7 +1413,8 @@
   "note": "華は下が十と一、草は下が十",
   "diff80": 0.4913,
   "diff28": 0.4633,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 110,
@@ -1317,7 +1426,8 @@
   "note": "華は下が十と一",
   "diff80": 0.8248,
   "diff28": 0.82,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 111,
@@ -1329,7 +1439,8 @@
   "note": "上部の草冠",
   "diff80": 0.7617,
   "diff28": 0.779,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 112,
@@ -1341,7 +1452,8 @@
   "note": "下部の山",
   "diff80": 0.5919,
   "diff28": 0.5855,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 113,
@@ -1353,7 +1465,8 @@
   "note": "口の追加",
   "diff80": 0.6632,
   "diff28": 0.743,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 114,
@@ -1365,7 +1478,8 @@
   "note": "鳥は上に白、馬は下に点4つ",
   "diff80": 0.7049,
   "diff28": 0.749,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 115,
@@ -1377,7 +1491,8 @@
   "note": "立は下に点なし、竜は下にヒ",
   "diff80": 0.8796,
   "diff28": 0.8619,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 116,
@@ -1389,7 +1504,8 @@
   "note": "旧字体との差",
   "diff80": 0.7308,
   "diff28": 0.7006,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 117,
@@ -1401,7 +1517,8 @@
   "note": "丸は点が外、円は四角い枠",
   "diff80": 0.9036,
   "diff28": 0.9138,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 118,
@@ -1413,7 +1530,8 @@
   "note": "内部の形（逆）",
   "diff80": 0.8996,
   "diff28": 0.8699,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 119,
@@ -1425,7 +1543,8 @@
   "note": "右側の追加",
   "diff80": 0.8542,
   "diff28": 0.8439,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 120,
@@ -1437,7 +1556,8 @@
   "note": "右側：殳と口",
   "diff80": 0.6242,
   "diff28": 0.6282,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 121,
@@ -1449,7 +1569,8 @@
   "note": "下部の皿",
   "diff80": 0.7182,
   "diff28": 0.7094,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 122,
@@ -1461,7 +1582,8 @@
   "note": "竹冠の追加",
   "diff80": 0.7909,
   "diff28": 0.7758,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 123,
@@ -1473,7 +1595,8 @@
   "note": "下部の違い",
   "diff80": 0.6538,
   "diff28": 0.682,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 124,
@@ -1485,7 +1608,8 @@
   "note": "偏と旁の入れ替え",
   "diff80": 0.5848,
   "diff28": 0.6166,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 125,
@@ -1497,7 +1621,8 @@
   "note": "右側：同と岡",
   "diff80": 0.5562,
   "diff28": 0.5735,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 126,
@@ -1509,7 +1634,8 @@
   "note": "右側：爰と叚",
   "diff80": 0.6368,
   "diff28": 0.583,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 127,
@@ -1521,7 +1647,8 @@
   "note": "右側の追加",
   "diff80": 0.7825,
   "diff28": 0.7344,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 128,
@@ -1533,7 +1660,8 @@
   "note": "弘は左が弓、広はまだれ",
   "diff80": 0.8539,
   "diff28": 0.8626,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 129,
@@ -1545,7 +1673,8 @@
   "note": "左は下が工、在は下が土",
   "diff80": 0.7441,
   "diff28": 0.8263,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 130,
@@ -1557,7 +1686,8 @@
   "note": "偏の有無（广）",
   "diff80": 0.865,
   "diff28": 0.8614,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 131,
@@ -1569,7 +1699,8 @@
   "note": "点の向きと撇の方向",
   "diff80": 0.7684,
   "diff28": 0.7854,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": true
  },
  {
   "id": 132,
@@ -1581,7 +1712,8 @@
   "note": "撇の方向",
   "diff80": 0.7688,
   "diff28": 0.7796,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": true
  },
  {
   "id": 133,
@@ -1593,7 +1725,8 @@
   "note": "横線の有無",
   "diff80": 0.7316,
   "diff28": 0.7635,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 134,
@@ -1605,7 +1738,8 @@
   "note": "点の有無",
   "diff80": 0.496,
   "diff28": 0.3768,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": true
  },
  {
   "id": 135,
@@ -1617,7 +1751,8 @@
   "note": "丸（半浄点）の有無",
   "diff80": 0.5436,
   "diff28": 0.5936,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 136,
@@ -1629,7 +1764,8 @@
   "note": "点々／丸",
   "diff80": 0.4917,
   "diff28": 0.1722,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 137,
@@ -1641,7 +1777,8 @@
   "note": "縦線の有無",
   "diff80": 0.7743,
   "diff28": 0.8447,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 138,
@@ -1653,7 +1790,8 @@
   "note": "左の縦線",
   "diff80": 0.9249,
   "diff28": 0.9389,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 139,
@@ -1665,7 +1803,8 @@
   "note": "マは角のある折れ、ムは1画の折れ",
   "diff80": 0.9261,
   "diff28": 0.9333,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 140,
@@ -1677,7 +1816,8 @@
   "note": "点の有無",
   "diff80": 0.7471,
   "diff28": 0.7823,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": true
  },
  {
   "id": 141,
@@ -1689,7 +1829,8 @@
   "note": "ワは上に横線あり",
   "diff80": 0.6471,
   "diff28": 0.7661,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 142,
@@ -1701,7 +1842,8 @@
   "note": "横線の有無",
   "diff80": 0.8953,
   "diff28": 0.8967,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 143,
@@ -1713,7 +1855,8 @@
   "note": "縦線の有無",
   "diff80": 0.8504,
   "diff28": 0.8553,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 144,
@@ -1725,7 +1868,8 @@
   "note": "大きさ",
   "diff80": 0.7305,
   "diff28": 0.6854,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": true
  },
  {
   "id": 145,
@@ -1737,7 +1881,8 @@
   "note": "大きさ",
   "diff80": 0.5339,
   "diff28": 0.5556,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": true
  },
  {
   "id": 146,
@@ -1749,7 +1894,8 @@
   "note": "大きさ",
   "diff80": 0.8359,
   "diff28": 0.8767,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": true
  },
  {
   "id": 147,
@@ -1761,7 +1907,8 @@
   "note": "大きさ",
   "diff80": 0.7946,
   "diff28": 0.8147,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": true
  },
  {
   "id": 148,
@@ -1773,7 +1920,8 @@
   "note": "大きさ",
   "diff80": 0.6224,
   "diff28": 0.6396,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": true
  },
  {
   "id": 149,
@@ -1785,7 +1933,8 @@
   "note": "大きさ",
   "diff80": 0.8147,
   "diff28": 0.84,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": true
  },
  {
   "id": 150,
@@ -1797,7 +1946,8 @@
   "note": "大きさ",
   "diff80": 0.685,
   "diff28": 0.7277,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": true
  },
  {
   "id": 151,
@@ -1809,7 +1959,8 @@
   "note": "大きさ",
   "diff80": 0.8192,
   "diff28": 0.8267,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": true
  },
  {
   "id": 152,
@@ -1821,19 +1972,8 @@
   "note": "大きさ",
   "diff80": 0.829,
   "diff28": 0.9386,
-  "source": "claude-curated-2026-12-24 batch1"
- },
- {
-  "id": 153,
-  "base": "ロ",
-  "odd": "口",
-  "script": "katakana",
-  "tier": 2,
-  "minCellPt": 40,
-  "note": "カタカナ／漢字（見た目は近似）",
-  "diff80": 0.6901,
-  "diff28": 0.6137,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": true
  },
  {
   "id": 154,
@@ -1845,7 +1985,8 @@
   "note": "右上の横線",
   "diff80": 0.5443,
   "diff28": 0.4692,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 155,
@@ -1857,7 +1998,8 @@
   "note": "濁点の有無",
   "diff80": 0.7493,
   "diff28": 0.8196,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 156,
@@ -1869,7 +2011,8 @@
   "note": "濁点／半浄点",
   "diff80": 0.3248,
   "diff28": 0.3565,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 157,
@@ -1881,7 +2024,8 @@
   "note": "結びの形",
   "diff80": 0.6624,
   "diff28": 0.7467,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 158,
@@ -1893,7 +2037,8 @@
   "note": "結びの有無",
   "diff80": 0.5042,
   "diff28": 0.5219,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 159,
@@ -1905,7 +2050,8 @@
   "note": "右の縦線",
   "diff80": 0.7412,
   "diff28": 0.7174,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 160,
@@ -1917,7 +2063,8 @@
   "note": "結びの形",
   "diff80": 0.5722,
   "diff28": 0.6378,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 161,
@@ -1929,7 +2076,8 @@
   "note": "結びの形（逆）",
   "diff80": 0.6924,
   "diff28": 0.7235,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 162,
@@ -1941,7 +2089,8 @@
   "note": "右上の点",
   "diff80": 0.7721,
   "diff28": 0.8486,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 163,
@@ -1953,7 +2102,8 @@
   "note": "横線の本数",
   "diff80": 0.744,
   "diff28": 0.7169,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 164,
@@ -1965,7 +2115,8 @@
   "note": "右線の長さ",
   "diff80": 0.9471,
   "diff28": 0.9351,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 165,
@@ -1977,7 +2128,8 @@
   "note": "らは上の線が長い",
   "diff80": 0.7961,
   "diff28": 0.8116,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 166,
@@ -1989,7 +2141,8 @@
   "note": "結びの位置",
   "diff80": 0.9087,
   "diff28": 0.8947,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 167,
@@ -2001,7 +2154,8 @@
   "note": "へは短く、くは長い折れ",
   "diff80": 0.9743,
   "diff28": 0.9596,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 168,
@@ -2013,7 +2167,8 @@
   "note": "向きの違い",
   "diff80": 0.9237,
   "diff28": 0.9186,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 169,
@@ -2025,7 +2180,8 @@
   "note": "結びの有無",
   "diff80": 0.7881,
   "diff28": 0.7264,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 170,
@@ -2037,7 +2193,8 @@
   "note": "結びの形",
   "diff80": 0.8549,
   "diff28": 0.8543,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 171,
@@ -2049,7 +2206,8 @@
   "note": "には右下に短い画が1つ多い",
   "diff80": 0.8414,
   "diff28": 0.8718,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 172,
@@ -2061,7 +2219,8 @@
   "note": "結びの有無",
   "diff80": 0.7491,
   "diff28": 0.7317,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 173,
@@ -2073,7 +2232,8 @@
   "note": "回転形",
   "diff80": 0.5863,
   "diff28": 0.6494,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 174,
@@ -2085,7 +2245,8 @@
   "note": "下部の結び",
   "diff80": 0.5874,
   "diff28": 0.6007,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 175,
@@ -2097,7 +2258,8 @@
   "note": "7は横線から斜めに下りる",
   "diff80": 0.8133,
   "diff28": 0.7962,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 176,
@@ -2109,7 +2271,8 @@
   "note": "左の開き",
   "diff80": 0.3431,
   "diff28": 0.3465,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 177,
@@ -2121,7 +2284,8 @@
   "note": "6は下が丸く閉じる",
   "diff80": 0.4649,
   "diff28": 0.4933,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 178,
@@ -2133,7 +2297,8 @@
   "note": "2は下が横線、7は斜め",
   "diff80": 0.7852,
   "diff28": 0.7973,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 179,
@@ -2145,7 +2310,8 @@
   "note": "9は上が丸、4は上が三角",
   "diff80": 0.8915,
   "diff28": 0.894,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 180,
@@ -2157,7 +2323,8 @@
   "note": "数字／英字（フォント依存）",
   "diff80": 0.6307,
   "diff28": 0.6289,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 181,
@@ -2169,7 +2336,8 @@
   "note": "数字／英小文字（フォント依存）",
   "diff80": 0.8793,
   "diff28": 0.7845,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 182,
@@ -2181,7 +2349,8 @@
   "note": "英大文字／小文字（フォント依存）",
   "diff80": 0.3557,
   "diff28": 0.4886,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 183,
@@ -2193,7 +2362,8 @@
   "note": "英字／数字",
   "diff80": 0.5498,
   "diff28": 0.5862,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 184,
@@ -2205,7 +2375,8 @@
   "note": "英字／数字",
   "diff80": 0.4895,
   "diff28": 0.5451,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 185,
@@ -2217,7 +2388,8 @@
   "note": "英字／数字",
   "diff80": 0.6294,
   "diff28": 0.543,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 186,
@@ -2229,7 +2401,8 @@
   "note": "英字／数字",
   "diff80": 0.6711,
   "diff28": 0.6517,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 187,
@@ -2241,7 +2414,8 @@
   "note": "二重丸",
   "diff80": 0.5142,
   "diff28": 0.4185,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 188,
@@ -2253,7 +2427,8 @@
   "note": "白抜き／黒",
   "diff80": 0.6413,
   "diff28": 0.5473,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 189,
@@ -2265,7 +2440,8 @@
   "note": "白抜き／黒",
   "diff80": 0.7728,
   "diff28": 0.781,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 190,
@@ -2277,7 +2453,8 @@
   "note": "白抜き／黒",
   "diff80": 0.4791,
   "diff28": 0.3831,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 191,
@@ -2289,7 +2466,8 @@
   "note": "白抜き／黒",
   "diff80": 0.7359,
   "diff28": 0.6286,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 192,
@@ -2301,7 +2479,8 @@
   "note": "音符の数",
   "diff80": 0.8634,
   "diff28": 0.8883,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 193,
@@ -2313,55 +2492,8 @@
   "note": "漢字の一／長音記号",
   "diff80": 0.3533,
   "diff28": 0.5196,
-  "source": "claude-curated-2026-12-24 batch1"
- },
- {
-  "id": 194,
-  "base": "二",
-  "odd": "ニ",
-  "script": "kanji",
-  "tier": 2,
-  "minCellPt": 40,
-  "note": "漢字／カタカナ",
-  "diff80": 0.8815,
-  "diff28": 0.8265,
-  "source": "claude-curated-2026-12-24 batch1"
- },
- {
-  "id": 195,
-  "base": "八",
-  "odd": "ハ",
-  "script": "kanji",
-  "tier": 2,
-  "minCellPt": 40,
-  "note": "漢字／カタカナ",
-  "diff80": 0.5621,
-  "diff28": 0.5196,
-  "source": "claude-curated-2026-12-24 batch1"
- },
- {
-  "id": 196,
-  "base": "工",
-  "odd": "エ",
-  "script": "kanji",
-  "tier": 2,
-  "minCellPt": 40,
-  "note": "漢字／カタカナ",
-  "diff80": 0.862,
-  "diff28": 0.9147,
-  "source": "claude-curated-2026-12-24 batch1"
- },
- {
-  "id": 197,
-  "base": "力",
-  "odd": "カ",
-  "script": "kanji",
-  "tier": 3,
-  "minCellPt": 40,
-  "note": "漢字／カタカナ",
-  "diff80": 0.6224,
-  "diff28": 0.5927,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": false
  },
  {
   "id": 198,
@@ -2373,31 +2505,8 @@
   "note": "漢字／カタカナ",
   "diff80": 0.3568,
   "diff28": 0.3392,
-  "source": "claude-curated-2026-12-24 batch1"
- },
- {
-  "id": 199,
-  "base": "千",
-  "odd": "チ",
-  "script": "kanji",
-  "tier": 3,
-  "minCellPt": 40,
-  "note": "漢字／カタカナ",
-  "diff80": 0.6758,
-  "diff28": 0.6163,
-  "source": "claude-curated-2026-12-24 batch1"
- },
- {
-  "id": 200,
-  "base": "卜",
-  "odd": "ト",
-  "script": "kanji",
-  "tier": 3,
-  "minCellPt": 40,
-  "note": "漢字／カタカナ",
-  "diff80": 0.2974,
-  "diff28": 0.3788,
-  "source": "claude-curated-2026-12-24 batch1"
+  "source": "claude-curated-2026-12-24 batch1",
+  "subtle": true
  },
  {
   "id": 201,
@@ -2409,7 +2518,8 @@
   "note": "黒丸／白丸",
   "diff80": 0.8088,
   "diff28": 0.7345,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 202,
@@ -2421,7 +2531,8 @@
   "note": "二重丸／黒丸",
   "diff80": 0.6826,
   "diff28": 0.6102,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 203,
@@ -2433,7 +2544,8 @@
   "note": "矢印の向き",
   "diff80": 0.5707,
   "diff28": 0.5969,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 204,
@@ -2445,7 +2557,8 @@
   "note": "矢印の向き",
   "diff80": 0.5887,
   "diff28": 0.6154,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 205,
@@ -2457,7 +2570,8 @@
   "note": "矢印の向き",
   "diff80": 0.98,
   "diff28": 0.9718,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 206,
@@ -2469,7 +2583,8 @@
   "note": "音符の形",
   "diff80": 0.8638,
   "diff28": 0.8869,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 207,
@@ -2481,7 +2596,8 @@
   "note": "黒／白ハート",
   "diff80": 0.8904,
   "diff28": 0.8502,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 208,
@@ -2493,7 +2609,8 @@
   "note": "全角プラス／マイナス",
   "diff80": 0.6512,
   "diff28": 0.4861,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 209,
@@ -2505,7 +2622,8 @@
   "note": "川は縦線3本だけ",
   "diff80": 0.8966,
   "diff28": 0.9524,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 210,
@@ -2517,7 +2635,8 @@
   "note": "点の追加",
   "diff80": 0.7113,
   "diff28": 0.732,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 211,
@@ -2529,7 +2648,8 @@
   "note": "重なり方",
   "diff80": 0.6668,
   "diff28": 0.7324,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 212,
@@ -2541,7 +2661,8 @@
   "note": "縦線の有無",
   "diff80": 0.7942,
   "diff28": 0.7826,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 213,
@@ -2553,7 +2674,8 @@
   "note": "月は左端が斜めに長い",
   "diff80": 0.8088,
   "diff28": 0.8547,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 214,
@@ -2565,7 +2687,8 @@
   "note": "横線の有無",
   "diff80": 0.817,
   "diff28": 0.7613,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 215,
@@ -2577,7 +2700,8 @@
   "note": "横線の本数",
   "diff80": 0.8486,
   "diff28": 0.8342,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 216,
@@ -2589,7 +2713,8 @@
   "note": "小は両脇に小さな点",
   "diff80": 0.881,
   "diff28": 0.927,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 217,
@@ -2601,7 +2726,8 @@
   "note": "中は縦線が上下に突き抜ける",
   "diff80": 0.8823,
   "diff28": 0.8837,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 218,
@@ -2613,7 +2739,8 @@
   "note": "横線の位置",
   "diff80": 0.7534,
   "diff28": 0.7924,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 219,
@@ -2625,7 +2752,8 @@
   "note": "撇の向き",
   "diff80": 0.6607,
   "diff28": 0.7572,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 220,
@@ -2637,7 +2765,8 @@
   "note": "男は下が力",
   "diff80": 0.8306,
   "diff28": 0.8083,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 221,
@@ -2649,7 +2778,8 @@
   "note": "母は中に点が2つ",
   "diff80": 0.8617,
   "diff28": 0.862,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 222,
@@ -2661,7 +2791,8 @@
   "note": "女は中央で画が交わる",
   "diff80": 0.9268,
   "diff28": 0.934,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 223,
@@ -2673,7 +2804,8 @@
   "note": "足は下半分が長い",
   "diff80": 0.7837,
   "diff28": 0.7731,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 224,
@@ -2685,7 +2817,8 @@
   "note": "耳は横線が4本",
   "diff80": 0.8425,
   "diff28": 0.8918,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 225,
@@ -2697,7 +2830,8 @@
   "note": "耳は大きく横線が4本",
   "diff80": 0.9243,
   "diff28": 0.9047,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 226,
@@ -2709,7 +2843,8 @@
   "note": "雪は下にヨ、雨は下に点4つ",
   "diff80": 0.7948,
   "diff28": 0.8014,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 227,
@@ -2721,7 +2856,8 @@
   "note": "雨は下に点4つ、電は下に田と曲線",
   "diff80": 0.7323,
   "diff28": 0.7491,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 228,
@@ -2733,7 +2869,8 @@
   "note": "雨は下に点4つ、雲は下がム",
   "diff80": 0.792,
   "diff28": 0.7862,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 229,
@@ -2745,7 +2882,8 @@
   "note": "水は左右に分かれる画がある",
   "diff80": 0.8662,
   "diff28": 0.8623,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 230,
@@ -2757,7 +2895,8 @@
   "note": "偏の有無",
   "diff80": 0.8198,
   "diff28": 0.8091,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 231,
@@ -2769,7 +2908,8 @@
   "note": "右側：同と艮",
   "diff80": 0.5549,
   "diff28": 0.4819,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 232,
@@ -2781,7 +2921,8 @@
   "note": "偏の有無（逆）",
   "diff80": 0.846,
   "diff28": 0.8349,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 233,
@@ -2793,7 +2934,8 @@
   "note": "木の数",
   "diff80": 0.7916,
   "diff28": 0.767,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 234,
@@ -2805,7 +2947,8 @@
   "note": "草は下が十、花は下が化",
   "diff80": 0.8178,
   "diff28": 0.8446,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 235,
@@ -2817,7 +2960,8 @@
   "note": "草は上が艹と早、竹は上が个个",
   "diff80": 0.8601,
   "diff28": 0.8645,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 236,
@@ -2829,7 +2973,8 @@
   "note": "麦は下の形が違う（夂）",
   "diff80": 0.7271,
   "diff28": 0.714,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 237,
@@ -2841,7 +2986,8 @@
   "note": "茶は上に艹（くさかんむり）",
   "diff80": 0.8191,
   "diff28": 0.8351,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 238,
@@ -2853,7 +2999,8 @@
   "note": "右側：酉と由",
   "diff80": 0.6625,
   "diff28": 0.712,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 239,
@@ -2865,7 +3012,8 @@
   "note": "魚は下が田と横線",
   "diff80": 0.7552,
   "diff28": 0.7782,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 240,
@@ -2877,7 +3025,8 @@
   "note": "牛は縦線が上に突き出る",
   "diff80": 0.7852,
   "diff28": 0.7889,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 241,
@@ -2889,7 +3038,8 @@
   "note": "猫は右側が苗",
   "diff80": 0.8558,
   "diff28": 0.8673,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 242,
@@ -2901,7 +3051,8 @@
   "note": "左側の追加",
   "diff80": 0.685,
   "diff28": 0.755,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 243,
@@ -2913,7 +3064,8 @@
   "note": "船は右側に口がある",
   "diff80": 0.85,
   "diff28": 0.8309,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 244,
@@ -2925,7 +3077,8 @@
   "note": "冊は縦線2本の門のような形",
   "diff80": 0.8933,
   "diff28": 0.871,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 245,
@@ -2937,7 +3090,8 @@
   "note": "万は横線の下に撇",
   "diff80": 0.8099,
   "diff28": 0.8094,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 246,
@@ -2949,7 +3103,8 @@
   "note": "星は上が日",
   "diff80": 0.7804,
   "diff28": 0.8306,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 247,
@@ -2961,7 +3116,8 @@
   "note": "夜は右下に点がある",
   "diff80": 0.8505,
   "diff28": 0.8117,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 248,
@@ -2973,7 +3129,8 @@
   "note": "朝は下に月",
   "diff80": 0.786,
   "diff28": 0.7851,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 249,
@@ -2985,7 +3142,8 @@
   "note": "夏は下に脚の形（夂）",
   "diff80": 0.8044,
   "diff28": 0.7676,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 250,
@@ -2997,7 +3155,8 @@
   "note": "冬は下に点が2つ",
   "diff80": 0.868,
   "diff28": 0.8417,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 251,
@@ -3009,7 +3168,8 @@
   "note": "秋は右側が火",
   "diff80": 0.8128,
   "diff28": 0.8259,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 252,
@@ -3021,7 +3181,8 @@
   "note": "冬は下に点が2つ",
   "diff80": 0.8402,
   "diff28": 0.846,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 253,
@@ -3033,7 +3194,8 @@
   "note": "寒は一番下に点が2つ",
   "diff80": 0.7619,
   "diff28": 0.7222,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 254,
@@ -3045,7 +3207,8 @@
   "note": "古は十と口だけ",
   "diff80": 0.8753,
   "diff28": 0.8874,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 255,
@@ -3057,7 +3220,8 @@
   "note": "短は左側が矢",
   "diff80": 0.8282,
   "diff28": 0.8156,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 256,
@@ -3069,7 +3233,8 @@
   "note": "低は下に点がある",
   "diff80": 0.868,
   "diff28": 0.8556,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 257,
@@ -3081,7 +3246,8 @@
   "note": "遅は中に羊が入る",
   "diff80": 0.8334,
   "diff28": 0.8447,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 258,
@@ -3093,7 +3259,8 @@
   "note": "中身：斤と袁",
   "diff80": 0.7351,
   "diff28": 0.6838,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 259,
@@ -3105,7 +3272,8 @@
   "note": "右側：月と音",
   "diff80": 0.8213,
   "diff28": 0.7894,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 260,
@@ -3117,7 +3285,8 @@
   "note": "軽は左側が車",
   "diff80": 0.7762,
   "diff28": 0.758,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 261,
@@ -3129,7 +3298,8 @@
   "note": "弱は弓が2つ並ぶ",
   "diff80": 0.759,
   "diff28": 0.7911,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 262,
@@ -3141,7 +3311,8 @@
   "note": "狭は右側が夹",
   "diff80": 0.832,
   "diff28": 0.8391,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 263,
@@ -3153,7 +3324,8 @@
   "note": "縦線の有無",
   "diff80": 0.5208,
   "diff28": 0.5161,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 264,
@@ -3165,7 +3337,8 @@
   "note": "準は下に十、准は左が冫",
   "diff80": 0.8031,
   "diff28": 0.8043,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 265,
@@ -3177,7 +3350,8 @@
   "note": "偏：扌（てへん）と犭",
   "diff80": 0.4906,
   "diff28": 0.5332,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 266,
@@ -3189,7 +3363,8 @@
   "note": "猫は左が犭、苗は上が艹",
   "diff80": 0.7884,
   "diff28": 0.7924,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 267,
@@ -3201,7 +3376,8 @@
   "note": "直は上に十と目、値は左にイ",
   "diff80": 0.636,
   "diff28": 0.678,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 268,
@@ -3213,7 +3389,8 @@
   "note": "真は下にハ、直は下にL形",
   "diff80": 0.7387,
   "diff28": 0.692,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 269,
@@ -3225,7 +3402,8 @@
   "note": "右側：艮と民",
   "diff80": 0.5896,
   "diff28": 0.6969,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 270,
@@ -3237,7 +3415,8 @@
   "note": "垂は上に撇と十、重は下に一",
   "diff80": 0.7043,
   "diff28": 0.6858,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 271,
@@ -3249,7 +3428,8 @@
   "note": "下部の点",
   "diff80": 0.6794,
   "diff28": 0.7028,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 272,
@@ -3261,7 +3441,8 @@
   "note": "右側の追加",
   "diff80": 0.7964,
   "diff28": 0.7637,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 273,
@@ -3273,7 +3454,8 @@
   "note": "典は下にハ、曲は中の線",
   "diff80": 0.7465,
   "diff28": 0.7372,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 274,
@@ -3285,7 +3467,8 @@
   "note": "偏：なしとさんずい",
   "diff80": 0.7389,
   "diff28": 0.7206,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 275,
@@ -3297,7 +3480,8 @@
   "note": "右側：彖と彔",
   "diff80": 0.4771,
   "diff28": 0.5344,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 276,
@@ -3309,7 +3493,8 @@
   "note": "偏：糸と金",
   "diff80": 0.5539,
   "diff28": 0.41,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 277,
@@ -3321,7 +3506,8 @@
   "note": "右側：田と且",
   "diff80": 0.6542,
   "diff28": 0.5714,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 278,
@@ -3333,7 +3519,8 @@
   "note": "偏：糸と示",
   "diff80": 0.535,
   "diff28": 0.5233,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 279,
@@ -3345,7 +3532,8 @@
   "note": "偏：示と犭（逆の組み合わせ）",
   "diff80": 0.6203,
   "diff28": 0.6489,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 280,
@@ -3357,7 +3545,8 @@
   "note": "偏の違い（糸／犭）",
   "diff80": 0.6745,
   "diff28": 0.5996,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 281,
@@ -3369,7 +3558,8 @@
   "note": "上：日と艹",
   "diff80": 0.6832,
   "diff28": 0.7159,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 282,
@@ -3381,7 +3571,8 @@
   "note": "草冠の追加",
   "diff80": 0.767,
   "diff28": 0.7797,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 283,
@@ -3393,7 +3584,8 @@
   "note": "下部の点",
   "diff80": 0.7693,
   "diff28": 0.7641,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 284,
@@ -3405,7 +3597,8 @@
   "note": "右側の追加",
   "diff80": 0.776,
   "diff28": 0.793,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 285,
@@ -3417,7 +3610,8 @@
   "note": "上：罒（あみがしら）と艹",
   "diff80": 0.5162,
   "diff28": 0.6059,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 286,
@@ -3429,7 +3623,8 @@
   "note": "しんにょうの有無",
   "diff80": 0.8481,
   "diff28": 0.7538,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 287,
@@ -3441,7 +3636,8 @@
   "note": "偏：犭と辶",
   "diff80": 0.7805,
   "diff28": 0.7672,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 288,
@@ -3453,7 +3649,8 @@
   "note": "偏：辶と犭",
   "diff80": 0.7295,
   "diff28": 0.7207,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 289,
@@ -3465,7 +3662,8 @@
   "note": "裏は中に里が入る",
   "diff80": 0.7423,
   "diff28": 0.7778,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 290,
@@ -3477,7 +3675,8 @@
   "note": "偏：丬と犬",
   "diff80": 0.7061,
   "diff28": 0.6501,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 291,
@@ -3489,7 +3688,8 @@
   "note": "偏：犬と士",
   "diff80": 0.6799,
   "diff28": 0.6959,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 292,
@@ -3501,7 +3701,8 @@
   "note": "草冠の追加",
   "diff80": 0.7569,
   "diff28": 0.7869,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 293,
@@ -3513,7 +3714,8 @@
   "note": "偏：さんずいとイ",
   "diff80": 0.5983,
   "diff28": 0.4447,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 294,
@@ -3525,7 +3727,8 @@
   "note": "偏：扌と女",
   "diff80": 0.4726,
   "diff28": 0.4499,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 295,
@@ -3537,7 +3740,8 @@
   "note": "営は下が呂、栄は下が木",
   "diff80": 0.7797,
   "diff28": 0.7903,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 296,
@@ -3549,7 +3753,8 @@
   "note": "栄は下が木、労は下が力",
   "diff80": 0.7646,
   "diff28": 0.7905,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 297,
@@ -3561,7 +3766,8 @@
   "note": "下部の虫",
   "diff80": 0.6977,
   "diff28": 0.7358,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 298,
@@ -3573,7 +3779,8 @@
   "note": "学は下が子、覚は下が見",
   "diff80": 0.7854,
   "diff28": 0.8167,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 299,
@@ -3585,7 +3792,8 @@
   "note": "字は下が子、学は上に点々と冖",
   "diff80": 0.6,
   "diff28": 0.7044,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 300,
@@ -3597,7 +3805,8 @@
   "note": "守は下が寸、字は下が子",
   "diff80": 0.7552,
   "diff28": 0.6726,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 301,
@@ -3609,7 +3818,8 @@
   "note": "完は下が元、守は下が寸",
   "diff80": 0.7696,
   "diff28": 0.7446,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 302,
@@ -3621,7 +3831,8 @@
   "note": "上部の点",
   "diff80": 0.7965,
   "diff28": 0.7945,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 303,
@@ -3633,7 +3844,8 @@
   "note": "偏：なしと火",
   "diff80": 0.8565,
   "diff28": 0.8115,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 304,
@@ -3645,7 +3857,8 @@
   "note": "下部の点",
   "diff80": 0.7493,
   "diff28": 0.7433,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 305,
@@ -3657,7 +3870,8 @@
   "note": "漁は左にさんずい",
   "diff80": 0.7399,
   "diff28": 0.7791,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 306,
@@ -3669,7 +3883,8 @@
   "note": "右側の追加",
   "diff80": 0.7418,
   "diff28": 0.7349,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 307,
@@ -3681,7 +3896,8 @@
   "note": "像は左にイ",
   "diff80": 0.7582,
   "diff28": 0.74,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 308,
@@ -3693,7 +3909,8 @@
   "note": "偏：阝と土",
   "diff80": 0.6488,
   "diff28": 0.6541,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 309,
@@ -3705,7 +3922,8 @@
   "note": "偏：土と木",
   "diff80": 0.6509,
   "diff28": 0.6737,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 310,
@@ -3717,7 +3935,8 @@
   "note": "口と木の上下入れ替え",
   "diff80": 0.866,
   "diff28": 0.8449,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 311,
@@ -3729,7 +3948,8 @@
   "note": "濁点の有無",
   "diff80": 0.8313,
   "diff28": 0.8114,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 312,
@@ -3741,7 +3961,8 @@
   "note": "濁点の有無",
   "diff80": 0.7136,
   "diff28": 0.7736,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 313,
@@ -3753,7 +3974,8 @@
   "note": "濁点の有無",
   "diff80": 0.8774,
   "diff28": 0.8531,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 314,
@@ -3765,7 +3987,8 @@
   "note": "濁点の有無",
   "diff80": 0.653,
   "diff28": 0.7085,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 315,
@@ -3777,7 +4000,8 @@
   "note": "濁点の有無",
   "diff80": 0.9607,
   "diff28": 0.9547,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 316,
@@ -3789,7 +4013,8 @@
   "note": "濁点の有無",
   "diff80": 0.7444,
   "diff28": 0.7747,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 317,
@@ -3801,7 +4026,8 @@
   "note": "濁点の有無",
   "diff80": 0.8266,
   "diff28": 0.84,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 318,
@@ -3813,7 +4039,8 @@
   "note": "濁点の有無",
   "diff80": 0.8149,
   "diff28": 0.835,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 319,
@@ -3825,7 +4052,8 @@
   "note": "濁点の有無",
   "diff80": 0.8361,
   "diff28": 0.858,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 320,
@@ -3837,7 +4065,8 @@
   "note": "濁点の有無",
   "diff80": 0.5111,
   "diff28": 0.529,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 321,
@@ -3849,7 +4078,8 @@
   "note": "濁点の有無",
   "diff80": 0.8762,
   "diff28": 0.7435,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 322,
@@ -3861,7 +4091,8 @@
   "note": "濁点の有無",
   "diff80": 0.7155,
   "diff28": 0.617,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 323,
@@ -3873,7 +4104,8 @@
   "note": "濁点の有無",
   "diff80": 0.831,
   "diff28": 0.9211,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 324,
@@ -3885,7 +4117,8 @@
   "note": "濁点の有無",
   "diff80": 0.821,
   "diff28": 0.8078,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 325,
@@ -3897,7 +4130,8 @@
   "note": "濁点の有無",
   "diff80": 0.7994,
   "diff28": 0.6796,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 326,
@@ -3909,7 +4143,8 @@
   "note": "濁点の有無",
   "diff80": 0.8177,
   "diff28": 0.8021,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 327,
@@ -3921,7 +4156,8 @@
   "note": "半浄点の有無",
   "diff80": 0.829,
   "diff28": 0.8478,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 328,
@@ -3933,7 +4169,8 @@
   "note": "半浄点の有無",
   "diff80": 0.7764,
   "diff28": 0.8142,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 329,
@@ -3945,7 +4182,8 @@
   "note": "半浄点の有無",
   "diff80": 0.8134,
   "diff28": 0.7778,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 330,
@@ -3957,7 +4195,8 @@
   "note": "半浄点の有無",
   "diff80": 0.6881,
   "diff28": 0.7297,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 331,
@@ -3969,7 +4208,8 @@
   "note": "濁点の有無",
   "diff80": 0.6463,
   "diff28": 0.62,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 332,
@@ -3981,7 +4221,8 @@
   "note": "濁点の有無",
   "diff80": 0.7439,
   "diff28": 0.8283,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 333,
@@ -3993,7 +4234,8 @@
   "note": "濁点の有無",
   "diff80": 0.9153,
   "diff28": 0.9152,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 334,
@@ -4005,7 +4247,8 @@
   "note": "濁点の有無",
   "diff80": 0.8419,
   "diff28": 0.7915,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 335,
@@ -4017,7 +4260,8 @@
   "note": "濁点の有無",
   "diff80": 0.6417,
   "diff28": 0.5833,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 336,
@@ -4029,7 +4273,8 @@
   "note": "濁点の有無",
   "diff80": 0.7966,
   "diff28": 0.7068,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 337,
@@ -4041,7 +4286,8 @@
   "note": "濁点の有無",
   "diff80": 0.4074,
   "diff28": 0.3041,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 338,
@@ -4053,7 +4299,8 @@
   "note": "濁点の有無",
   "diff80": 0.7169,
   "diff28": 0.7653,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 339,
@@ -4065,7 +4312,8 @@
   "note": "濁点の有無",
   "diff80": 0.7407,
   "diff28": 0.8695,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 340,
@@ -4077,7 +4325,8 @@
   "note": "濁点の有無",
   "diff80": 0.4683,
   "diff28": 0.622,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 341,
@@ -4089,7 +4338,8 @@
   "note": "濁点の有無",
   "diff80": 0.7978,
   "diff28": 0.7321,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 342,
@@ -4101,7 +4351,8 @@
   "note": "濁点の有無",
   "diff80": 0.9271,
   "diff28": 0.9094,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 343,
@@ -4113,7 +4364,8 @@
   "note": "濁点の有無",
   "diff80": 0.6123,
   "diff28": 0.5973,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 344,
@@ -4125,7 +4377,8 @@
   "note": "濁点の有無",
   "diff80": 0.7961,
   "diff28": 0.7184,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 345,
@@ -4137,7 +4390,8 @@
   "note": "濁点の有無",
   "diff80": 0.7213,
   "diff28": 0.6403,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 346,
@@ -4149,7 +4403,8 @@
   "note": "濁点の有無",
   "diff80": 0.5342,
   "diff28": 0.6446,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 347,
@@ -4161,7 +4416,8 @@
   "note": "濁点の有無",
   "diff80": 0.8087,
   "diff28": 0.7166,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 348,
@@ -4173,7 +4429,8 @@
   "note": "濁点の有無",
   "diff80": 0.8046,
   "diff28": 0.8209,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 349,
@@ -4185,7 +4442,8 @@
   "note": "半浄点の有無",
   "diff80": 0.6071,
   "diff28": 0.6026,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 350,
@@ -4197,7 +4455,8 @@
   "note": "半浄点の有無",
   "diff80": 0.4105,
   "diff28": 0.4091,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 351,
@@ -4209,7 +4468,8 @@
   "note": "半浄点の有無",
   "diff80": 0.7852,
   "diff28": 0.7462,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 352,
@@ -4221,7 +4481,8 @@
   "note": "半浄点の有無",
   "diff80": 0.7293,
   "diff28": 0.7943,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 353,
@@ -4233,7 +4494,8 @@
   "note": "8は真ん中がくびれる",
   "diff80": 0.5748,
   "diff28": 0.5853,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 354,
@@ -4245,7 +4507,8 @@
   "note": "6は上が開いている",
   "diff80": 0.4947,
   "diff28": 0.5163,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 355,
@@ -4257,7 +4520,8 @@
   "note": "9は下が開いている",
   "diff80": 0.4245,
   "diff28": 0.5353,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 356,
@@ -4269,7 +4533,8 @@
   "note": "5は角ばっていて、3は丸い",
   "diff80": 0.5899,
   "diff28": 0.6009,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 357,
@@ -4281,7 +4546,8 @@
   "note": "9は丸と縦線",
   "diff80": 0.8407,
   "diff28": 0.8523,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 358,
@@ -4293,7 +4559,8 @@
   "note": "2は下に横線が伸びる",
   "diff80": 0.862,
   "diff28": 0.8558,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 359,
@@ -4305,7 +4572,8 @@
   "note": "3は下側も丸い",
   "diff80": 0.6122,
   "diff28": 0.5,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  },
  {
   "id": 360,
@@ -4317,6 +4585,7 @@
   "note": "7は2画、4は3画",
   "diff80": 0.9038,
   "diff28": 0.9113,
-  "source": "claude-curated-2026-12-24 batch2"
+  "source": "claude-curated-2026-12-24 batch2",
+  "subtle": false
  }
 ]

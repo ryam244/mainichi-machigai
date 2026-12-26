@@ -25,6 +25,7 @@ struct PairItem: Codable, Identifiable {
     let tier: Int
     let minCellPt: Int
     let note: String
+    let subtle: Bool
 }
 
 // MARK: - Daily schedule (pre-generated, machine-checked)
@@ -80,9 +81,12 @@ enum PuzzleFactory {
         let colsP = DataStore.colsPattern[wd]
         var rng = SplitMix64(seed: UInt64(DateUtil.numericKey(date))!)
         return (0..<5).map { i in
-            let pool = DataStore.pools[tiers[i]]!
-            let pair = pool[rng.below(pool.count)]
             let cols = colsP[i]
+            // Class-B (subtle) pairs: Q4-Q5 only, on boards of <= 6 cols.
+            let pool = DataStore.pools[tiers[i]]!.filter { p in
+                !p.subtle || (i >= 3 && cols <= 6)
+            }
+            let pair = pool[rng.below(pool.count)]
             let rows = cols + rng.below(3)
             return puzzle(pair: pair, cols: cols, rows: rows, dir: rng.below(2),
                           seed: UInt64(DateUtil.numericKey(date))! * 10 + UInt64(i))
@@ -101,8 +105,10 @@ enum DataStore {
         return Dictionary(uniqueKeysWithValues: days.map { ($0.date, $0) })
     }()
     // Sun Q1 = T2 warm-up (Ariyama, 2026-12-24)
-    static let tierPattern = [[1,1,1,2,2],[1,1,2,2,2],[1,2,2,2,3],[2,2,2,3,3],[2,2,3,3,3],[2,3,3,3,3],[2,3,3,3,3]]
-    static let colsPattern = [[4,4,5,5,5],[4,5,5,5,6],[5,5,6,6,6],[5,6,6,6,7],[6,6,7,7,7],[6,7,7,8,8],[6,7,8,8,8]]
+    // v2 difficulty curve (2026-12-26): Q1 = tier 1 (Sun tier 2), Q2 <= tier 2,
+    // tier 3 from Q3; early boards stay small. Mirrors pairs/make_schedule.py.
+    static let tierPattern = [[1,1,2,2,3],[1,1,2,3,3],[1,2,2,3,3],[1,2,2,3,3],[1,2,3,3,3],[1,2,3,3,3],[2,2,3,3,3]]
+    static let colsPattern = [[4,5,5,6,6],[4,5,6,6,7],[5,5,6,6,7],[5,6,6,6,8],[5,6,6,7,8],[5,6,6,7,8],[5,6,6,7,8]]
 
     static func load<T: Decodable>(_ name: String) -> T {
         let url = Bundle.main.url(forResource: name, withExtension: "json")!
